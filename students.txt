@@ -1,2 +1,3 @@
-101, Syeda, Software Engineering
-102, Rukhsar Fatima, Computer Science
+101, Syeda, Computer Science
+102, Rukhsar Fatima, Software Engineering
+103, Ali, Data Science
